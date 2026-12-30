@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="banner.svg" alt="Sain: desarrollo web y servidores de Minecraft" width="100%">
+  <img src="banner.svg" alt="Sain: web development and Minecraft servers" width="100%">
 </p>
 
-<h3 align="center">Lenguajes</h3>
+<h3 align="center">Languages</h3>
 
 <p align="center">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
@@ -30,38 +30,38 @@
   <img alt="npm" src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&amp;logo=npm&amp;logoColor=white">
 </p>
 
-<h3 align="center">Servidores de Minecraft</h3>
+<h3 align="center">Minecraft Servers</h3>
 
-<p align="center">Lo que más hago es configurar servidores y crear cores para todas las versiones.</p>
+<p align="center">I mostly set up servers and build custom cores for every version.</p>
 
 <p align="center">
-  <img alt="Configuración de plugins: 1.8 - 26.4" src="https://img.shields.io/badge/Configuraci%C3%B3n_de_plugins-1.8_--_26.4-0083FD?style=for-the-badge&amp;labelColor=21262D">
-  <img alt="Creación de cores: Todas las versiones" src="https://img.shields.io/badge/Creaci%C3%B3n_de_cores-Todas_las_versiones-0083FD?style=for-the-badge&amp;labelColor=21262D">
+  <img alt="Plugin configuration: 1.8 - 26.4" src="https://img.shields.io/badge/Plugin_configuration-1.8_--_26.4-0083FD?style=for-the-badge&amp;labelColor=21262D">
+  <img alt="Custom cores: All versions" src="https://img.shields.io/badge/Custom_cores-All_versions-0083FD?style=for-the-badge&amp;labelColor=21262D">
   <br>
   <img alt="Spigot" src="https://img.shields.io/badge/Spigot-F7931E?style=for-the-badge&amp;logo=spigotmc&amp;logoColor=white">
   <img alt="Bukkit" src="https://img.shields.io/badge/Bukkit-C0504D?style=for-the-badge">
   <img alt="Velocity" src="https://img.shields.io/badge/Velocity-1BBAE0?style=for-the-badge">
 </p>
 
-<h3 align="center">Herramientas</h3>
+<h3 align="center">Tools</h3>
 
 <p align="center">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white">
-  <img alt="Linux básico" src="https://img.shields.io/badge/Linux_b%C3%A1sico-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
+  <img alt="Basic Linux" src="https://img.shields.io/badge/Basic_Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
 </p>
 
-<h3 align="center">Traducción</h3>
+<h3 align="center">Translation</h3>
 
 <p align="center">
-  <img alt="Español / Inglés" src="https://img.shields.io/badge/Espa%C3%B1ol_/_Ingl%C3%A9s-4285F4?style=for-the-badge&amp;logo=googletranslate&amp;logoColor=white">
+  <img alt="Spanish / English" src="https://img.shields.io/badge/Spanish_/_English-4285F4?style=for-the-badge&amp;logo=googletranslate&amp;logoColor=white">
 </p>
 
-<h3 align="center">Proyectos</h3>
+<h3 align="center">Projects</h3>
 
 <p align="center">
-  <a href="https://ederus.com"><img src="proyectos/ederus.svg" width="400" alt="Ederus: Fundador. Mi proyecto personal de Minecraft."></a>
-  <a href="https://www.roblox.com/games/120299741604934/Grimoires-Era"><img src="proyectos/funzybot.svg" width="400" alt="FunzyBot: Bot de Discord de Grimoires Era, juego de Roblox con más de 7M de visitas. Staff, reportes y tickets."></a>
-  <a href="https://funzystudios.com/wiki"><img src="proyectos/wiki-grimoires-era.svg" width="400" alt="Wiki de Grimoires Era: Wiki oficial, más de 500 artículos. Hecha con Next.js."></a>
+  <a href="https://ederus.com"><img src="proyectos/ederus.svg" width="400" alt="Ederus: Founder. My personal Minecraft project."></a>
+  <a href="https://www.roblox.com/games/120299741604934/Grimoires-Era"><img src="proyectos/funzybot.svg" width="400" alt="FunzyBot: Discord bot for Grimoires Era, a Roblox game with over 7M visits. Staff, reports and tickets."></a>
+  <a href="https://funzystudios.com/wiki"><img src="proyectos/wiki-grimoires-era.svg" width="400" alt="Grimoires Era Wiki: Official wiki, 500+ articles. Built with Next.js."></a>
 </p>
 
-<p align="center">Puedo hacer cualquier tipo de bot.</p>
+<p align="center">I can build any kind of bot.</p>
