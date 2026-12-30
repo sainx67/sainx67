@@ -57,8 +57,9 @@
 <h3 align="center">Proyectos</h3>
 
 <p align="center">
-  <a href="https://ederus.com"><img src="proyectos/ederus.svg" width="400" alt="Ederus: Red de servidores de Minecraft."></a>
+  <a href="https://ederus.com"><img src="proyectos/ederus.svg" width="400" alt="Ederus: Fundador. Mi proyecto personal de Minecraft."></a>
   <a href="https://www.roblox.com/games/120299741604934/Grimoires-Era"><img src="proyectos/funzybot.svg" width="400" alt="FunzyBot: Bot de Discord de Grimoires Era, juego de Roblox con más de 7M de visitas. Staff, reportes y tickets."></a>
+  <a href="https://funzystudios.com/wiki"><img src="proyectos/wiki-grimoires-era.svg" width="400" alt="Wiki de Grimoires Era: Wiki oficial del juego, con más de 500 artículos."></a>
 </p>
 
 <p align="center">Puedo hacer cualquier tipo de bot.</p>
